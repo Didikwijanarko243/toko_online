@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>toko-online</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet">
+  </head>
+  <body>
+    <div class="min-h-screen bg-gray-50">
+      <nav class="bg-white shadow-sm sticky top-0 z-10">
+        <div class="max-w-6xl mx-auto px-6">
+
+          <input type="checkbox" id="menu-toggle" class="peer hidden">
+
+          <div class="flex items-center justify-between h-16">
+            <a href="#" class="text-xl font-bold text-gray-800">Toko Saya</a>
+
+            <div class="hidden md:flex items-center gap-8">
+              <a href="#"
+                class="text-gray-600 hover:text-blue-600 transition-colors">Beranda</a>
+              <a href="#"
+                class="text-gray-600 hover:text-blue-600 transition-colors">Produk</a>
+              <a href="#"
+                class="text-gray-600 hover:text-blue-600 transition-colors">Tentang</a>
+              <a href="#"
+                class="text-gray-600 hover:text-blue-600 transition-colors">Kontak</a>
+            </div>
+
+            <div class="flex items-center gap-5">
+              <button class="relative">
+                <svg class="w-6 h-6 text-gray-700" fill="none"
+                  stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M9 21a1 1 0 100-2 1 1 0 000 2zm8 0a1 1 0 100-2 1 1 0 000 2z" />
+                </svg>
+                <span
+                  class="absolute -top-2 -right-2 bg-blue-600 text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">3</span>
+              </button>
+
+              <label for="menu-toggle" class="md:hidden cursor-pointer">
+                <svg class="w-6 h-6 text-gray-700" fill="none"
+                  stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+              </label>
+            </div>
+          </div>
+
+          <div class="hidden peer-checked:flex md:hidden flex-col gap-3 pb-4">
+            <a href="#" class="text-gray-600 hover:text-blue-600">Beranda</a>
+            <a href="#" class="text-gray-600 hover:text-blue-600">Produk</a>
+            <a href="#" class="text-gray-600 hover:text-blue-600">Tentang</a>
+            <a href="#" class="text-gray-600 hover:text-blue-600">Kontak</a>
+          </div>
+
+        </div>
+      </nav>
+
+      <main class="max-w-6xl mx-auto px-6 py-8">
+        <h2 class="text-2xl font-semibold text-gray-800 mb-6">Produk
+          Pilihan</h2>
+
+        <div
+          class=" grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+
+          <div
+            class="group bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300">
+            <div class="relative overflow-hidden">
+              <img src="https://placehold.co/400x300" alt="Sneakers"
+                class="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-110">
+              <span
+                class="absolute top-3 left-3 bg-red-500 text-white text-xs font-semibold px-2 py-1 rounded-full">Diskon
+                20%</span>
+            </div>
+            <div class="p-4">
+              <h3
+                class="text-lg font-semibold text-gray-800 group-hover:text-blue-600 transition-colors">Sneakers
+                Classic Putih</h3>
+              <p class="text-sm text-gray-500 mt-1">Ukuran 38–43 tersedia</p>
+              <div class="mt-4">
+                <span
+                  class="text-gray-400 text-sm line-through">Rp450.000</span>
+                <span
+                  class="text-xl font-bold text-gray-900 ml-2">Rp360.000</span>
+              </div>
+              <button
+                class="w-full mt-4 bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 rounded-lg transition-colors duration-200">
+                Tambah ke Keranjang
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="group bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300">
+            <div class="relative overflow-hidden">
+              <img src="https://placehold.co/400x300" alt="Sneakers"
+                class="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-110">
+              <span
+                class="absolute top-3 left-3 bg-red-500 text-white text-xs font-semibold px-2 py-1 rounded-full">Diskon
+                20%</span>
+            </div>
+            <div class="p-4">
+              <h3
+                class="text-lg font-semibold text-gray-800 group-hover:text-blue-600 transition-colors">Tas
+                Selempang
+                Kanvas</h3>
+              <p class="text-sm text-gray-500 mt-1">Warna krem, bahan kanvas
+                tebal</p>
+              <div class="mt-4">
+                <span class="text-xl font-bold text-gray-900">Rp225.000</span>
+              </div>
+              <button
+                class="w-full mt-4 bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 rounded-lg transition-colors duration-200">
+                Tambah ke Keranjang
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="group bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300">
+            <div class="relative overflow-hidden">
+              <img src="https://placehold.co/400x300" alt="Jam Tangan"
+                class="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-110">
+              <span
+                class="absolute top-3 left-3 bg-green-500 text-white text-xs font-semibold px-2 py-1 rounded-full">Baru</span>
+            </div>
+            <div class="p-4">
+              <h3
+                class="text-lg font-semibold text-gray-800 group-hover:text-blue-600 transition-colors">Jam
+                Tangan
+                Minimalis</h3>
+              <p class="text-sm text-gray-500 mt-1">Tali kulit, anti air</p>
+              <div class="mt-4">
+                <span class="text-xl font-bold text-gray-900">Rp310.000</span>
+              </div>
+              <button
+                class="w-full mt-4 bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 rounded-lg transition-colors duration-200">
+                Tambah ke Keranjang
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="group bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300">
+            <div class="relative overflow-hidden">
+              <img src="https://placehold.co/400x300" alt="Topi"
+                class="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-110">
+              <span
+                class="absolute top-3 left-3 bg-green-500 text-white text-xs font-semibold px-2 py-1 rounded-full">terbaru</span>
+            </div>
+            <div class="p-4">
+              <h3
+                class="text-lg font-semibold text-gray-800 transition-colors group-hover:text-blue-600">Topi
+                Bucket
+                Polos</h3>
+              <p class="text-sm text-gray-500 mt-1">Cocok untuk segala
+                outfit</p>
+              <div class="mt-4">
+                <span class="text-xl font-bold text-gray-900">Rp95.000</span>
+              </div>
+              <button
+                class="w-full mt-4 bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 rounded-lg transition-colors duration-200">
+                Tambah ke Keranjang
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </main>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
